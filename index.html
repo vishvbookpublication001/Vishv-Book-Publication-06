@@ -3,17 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>VISHV BOOK PUBLICATION | Premium Book Writing Projects</title>
-    <meta name="description" content="Join VISHV BOOK PUBLICATION for premium remote book writing projects. Work from home, weekly payments, 100% trusted projects." />
+    <title>VISHV BOOK PUBLICATION | Remote Book Writing Projects</title>
+    <meta name="description" content="Explore remote book writing assignments with VISHV BOOK PUBLICATION. Flexible hours and project-based payouts upon review." />
     <!-- Open Graph / Social Sharing Meta Tags -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="VISHV BOOK PUBLICATION | Premium Book Writing Projects" />
-    <meta property="og:description" content="Join VISHV BOOK PUBLICATION for premium remote book writing projects. Work from home, weekly payments, 100% trusted projects." />
+    <meta property="og:title" content="VISHV BOOK PUBLICATION | Remote Book Writing Projects" />
+    <meta property="og:description" content="Explore remote book writing assignments with VISHV BOOK PUBLICATION. Flexible hours and project-based payouts upon review." />
     <meta property="og:site_name" content="VISHV BOOK PUBLICATION" />
     <!-- Twitter Social Tags -->
     <meta property="twitter:card" content="summary" />
-    <meta property="twitter:title" content="VISHV BOOK PUBLICATION | Premium Book Writing Projects" />
-    <meta property="twitter:description" content="Join VISHV BOOK PUBLICATION for premium remote book writing projects. Work from home, weekly payments, 100% trusted projects." />
+    <meta property="twitter:title" content="VISHV BOOK PUBLICATION | Remote Book Writing Projects" />
+    <meta property="twitter:description" content="Explore remote book writing assignments with VISHV BOOK PUBLICATION. Flexible hours and project-based payouts upon review." />
     <!-- Google Fonts Poppins -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,24 +35,17 @@
     <style>
       /* --- Custom CSS --- */
       :root {
-        --primary: #9E4B5E; /* Deep Rose Accent */
+        --primary: #9E4B5E;
         --primary-hover: #803A4A;
-        --secondary: #4A7A52; /* Deep Sage Green Accent */
+        --secondary: #4A7A52;
         --secondary-hover: #3B6342;
-        
-        /* User Requested Colors */
-        --color-rose: #F2C7C7; /* Soft Pastel Rose */
-        --color-mint: #D5F3D8; /* Soft Pale Mint Green */
-        --color-pink: #FFB7C5; /* Warm Cherry Blossom Pink */
-        
-        --accent-yellow: #F2C7C7;
-        --accent-yellow-dark: #E2B4B4;
-        
+
+        --color-rose: #F2C7C7;
+        --color-mint: #D5F3D8;
+        --color-pink: #FFB7C5;
+
         --gradient-primary: linear-gradient(135deg, #FFB7C5 0%, #F2C7C7 50%, #D5F3D8 100%);
         --gradient-hover: linear-gradient(135deg, #F0A3B2 0%, #E0B4B4 50%, #C2E2C5 100%);
-        --gradient-orange-yellow: linear-gradient(135deg, #FFB7C5, #F2C7C7);
-        --gradient-yellow-green: linear-gradient(135deg, #F2C7C7, #D5F3D8);
-        --gradient-orange-green: linear-gradient(135deg, #FFB7C5, #D5F3D8);
         --telegram-blue: #24A1DE;
         --telegram-blue-hover: #1d87bd;
         --bg-light: #FAF5F6;
@@ -85,7 +78,6 @@
         position: relative;
       }
 
-      /* Glowing background highlights (#FFB7C5, #D5F3D8, #F2C7C7) */
       .bg-glow {
         position: fixed;
         width: 400px;
@@ -99,100 +91,10 @@
       .bg-glow-2 { top: 40%; right: -100px; background: radial-gradient(circle, rgba(213, 243, 216, 0.5) 0%, rgba(255, 183, 197, 0.25) 100%); }
       .bg-glow-3 { top: 75%; left: 10%; background: radial-gradient(circle, rgba(242, 199, 199, 0.4) 0%, rgba(213, 243, 216, 0.35) 100%); }
 
-      /* Top Timer Bar */
-      .timer-bar {
-        background: linear-gradient(135deg, #7A3342 0%, #9E4B5E 50%, #4A7A52 100%);
-        color: white;
-        padding: 5px 20px;
-        text-align: center;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        gap: 12px;
-        font-size: 0.85rem;
-        font-weight: 500;
-        box-shadow: 0 4px 15px rgba(122, 51, 66, 0.25);
-        position: sticky;
-        top: 0;
-        z-index: 1100;
-        backdrop-filter: blur(10px);
-        transition: var(--transition);
-      }
-
-      .timer-content {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        flex-wrap: wrap;
-        justify-content: center;
-      }
-
-      .timer-icon {
-        animation: spin-timer 4s linear infinite;
-        display: inline-block;
-        vertical-align: middle;
-      }
-
-      @keyframes spin-timer {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
-      }
-
-      .countdown-val {
-        background: #D5F3D8;
-        color: #1C3821;
-        padding: 2px 8px;
-        border-radius: 4px;
-        font-weight: 800;
-        min-width: 32px;
-        display: inline-block;
-        font-variant-numeric: tabular-nums;
-        box-shadow: 0 2px 6px rgba(0,0,0,0.12);
-      }
-
-      .btn-stop-timer {
-        background: rgba(255, 255, 255, 0.2);
-        color: white;
-        border: 1px solid rgba(255, 255, 255, 0.4);
-        padding: 2px 10px;
-        border-radius: 20px;
-        font-size: 0.75rem;
-        cursor: pointer;
-        font-weight: 600;
-        transition: var(--transition);
-        margin-left: 10px;
-      }
-
-      .btn-stop-timer:hover {
-        background: rgba(255, 255, 255, 0.35);
-        border-color: white;
-      }
-
-      .timer-stopped-badge {
-        background: rgba(239, 68, 68, 0.25);
-        border: 1px solid rgba(239, 68, 68, 0.5);
-        color: #fca5a5;
-        padding: 2px 10px;
-        border-radius: 20px;
-        font-size: 0.75rem;
-        font-weight: 600;
-        display: none;
-      }
-
-      .blink {
-        animation: blinker 1s linear infinite;
-      }
-
-      @keyframes blinker {
-        50% {
-          opacity: 0.2;
-        }
-      }
-
       /* Navigation Header */
       .nav-header {
         position: sticky;
-        top: 45px; /* Sits directly below countdown timer bar */
+        top: 0;
         background: rgba(255, 255, 255, 0.92);
         backdrop-filter: blur(20px);
         -webkit-backdrop-filter: blur(20px);
@@ -211,17 +113,6 @@
         box-shadow: 0 4px 20px rgba(158, 75, 94, 0.12);
       }
 
-      /* Adjust header sticky position when timer bar is closed/scrolled away */
-      .timer-bar.hidden {
-        margin-top: -45px;
-        opacity: 0;
-        pointer-events: none;
-      }
-
-      .timer-bar.hidden + .nav-header {
-        top: 0;
-      }
-
       .brand-logo {
         font-size: 1.35rem;
         font-weight: 800;
@@ -235,7 +126,6 @@
         gap: 8px;
       }
 
-      /* Buttons & CTAs */
       .btn {
         display: inline-flex;
         align-items: center;
@@ -252,37 +142,12 @@
         white-space: nowrap;
       }
 
-      .btn-primary {
-        background: var(--gradient-primary);
-        color: #2B1C20;
-        box-shadow: 0 4px 15px rgba(158, 75, 94, 0.3);
-      }
-
-      .btn-primary:hover {
-        background: var(--gradient-hover);
-        transform: translateY(-2px);
-        box-shadow: 0 6px 20px rgba(158, 75, 94, 0.4);
-      }
-
-      .btn-outline {
-        background: transparent;
-        color: var(--text-main);
-        border: 2px solid rgba(158, 75, 94, 0.3);
-      }
-
-      .btn-outline:hover {
-        border-color: var(--primary);
-        color: var(--primary);
-        transform: translateY(-2px);
-      }
-
       .btn-sm {
         padding: 8px 18px;
         font-size: 0.85rem;
         border-radius: 8px;
       }
 
-      /* Containers and grids */
       .container {
         width: 100%;
         max-width: 1200px;
@@ -347,8 +212,15 @@
         font-size: 1.15rem;
         color: var(--text-muted);
         line-height: 1.6;
-        margin-bottom: 36px;
+        margin-bottom: 20px;
         max-width: 680px;
+      }
+
+      .disclaimer-note {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        margin-bottom: 32px;
+        max-width: 660px;
       }
 
       .hero-actions {
@@ -359,65 +231,22 @@
         flex-wrap: wrap;
       }
 
-      /* Telegram Branded Button Styles - STRICTLY BLUE WITH SHINE & HIGHLIGHTER */
+      /* Telegram Branded Button */
       .btn-telegram {
         position: relative !important;
         overflow: hidden !important;
         background: #24A1DE !important;
         color: white !important;
         border: none !important;
-        box-shadow: 0 4px 18px rgba(36, 161, 222, 0.4), 0 0 0 2px rgba(36, 161, 222, 0.3) !important;
-        animation: pulseHighlight 2.5s infinite ease-in-out !important;
+        box-shadow: 0 4px 18px rgba(36, 161, 222, 0.35) !important;
         z-index: 1;
-      }
-
-      /* Glowing Highlighter Ring Effect */
-      @keyframes pulseHighlight {
-        0%, 100% {
-          box-shadow: 0 4px 20px rgba(36, 161, 222, 0.4), 0 0 0 3px rgba(36, 161, 222, 0.35);
-          transform: scale(1);
-        }
-        50% {
-          box-shadow: 0 8px 30px rgba(36, 161, 222, 0.75), 0 0 0 6px rgba(36, 161, 222, 0.3), 0 0 20px rgba(36, 161, 222, 0.6);
-          transform: scale(1.03);
-        }
-      }
-
-      /* Shining Light / Shimmer Beam Effect */
-      .btn-telegram::after {
-        content: '';
-        position: absolute;
-        top: -50%;
-        left: -75%;
-        width: 50%;
-        height: 200%;
-        background: linear-gradient(
-          60deg,
-          rgba(255, 255, 255, 0) 0%,
-          rgba(255, 255, 255, 0.25) 30%,
-          rgba(255, 255, 255, 0.95) 50%,
-          rgba(255, 255, 255, 0.25) 70%,
-          rgba(255, 255, 255, 0) 100%
-        );
-        transform: rotate(25deg);
-        animation: btnShine 2.2s infinite ease-in-out;
-        pointer-events: none;
-      }
-
-      @keyframes btnShine {
-        0% {
-          left: -75%;
-        }
-        40%, 100% {
-          left: 130%;
-        }
       }
 
       .btn-telegram:hover {
         background: #1d87bd !important;
         color: white !important;
-        transform: translateY(-3px) scale(1.05) !important;
-        box-shadow: 0 10px 35px rgba(36, 161, 222, 0.8), 0 0 0 6px rgba(36, 161, 222, 0.5) !important;
+        transform: translateY(-2px) !important;
+        box-shadow: 0 8px 25px rgba(36, 161, 222, 0.5) !important;
       }
 
       /* Section Heading */
@@ -439,7 +268,6 @@
         margin-bottom: 12px;
         display: inline-block;
         border: 1px solid rgba(74, 122, 82, 0.3);
-        box-shadow: 0 2px 8px rgba(74, 122, 82, 0.1);
       }
 
       .section-title {
@@ -546,7 +374,6 @@
       .trust-badge-item:hover {
         transform: translateY(-2px);
         border-color: #9E4B5E;
-        box-shadow: 0 8px 20px rgba(158, 75, 94, 0.15);
       }
 
       .trust-badge-item svg {
@@ -592,10 +419,6 @@
         border-bottom: none;
       }
 
-      .project-table tbody tr {
-        transition: var(--transition);
-      }
-
       .project-table tbody tr:hover {
         background: rgba(255, 183, 197, 0.2);
       }
@@ -617,7 +440,6 @@
         border-radius: 100px;
         font-weight: 800;
         display: inline-block;
-        box-shadow: 0 2px 8px rgba(158, 75, 94, 0.08);
       }
 
       /* Process Section */
@@ -670,7 +492,6 @@
 
       .process-step:hover .process-icon-outer {
         border-color: var(--primary);
-        box-shadow: 0 10px 25px rgba(158, 75, 94, 0.2);
         transform: translateY(-4px);
       }
 
@@ -688,7 +509,6 @@
         justify-content: center;
         font-size: 0.8rem;
         font-weight: 700;
-        box-shadow: 0 4px 10px rgba(158, 75, 94, 0.3);
       }
 
       .process-title {
@@ -704,46 +524,6 @@
         line-height: 1.5;
         max-width: 200px;
         margin: 0 auto;
-      }
-
-      /* Counters Section */
-      .counters-section {
-        background: linear-gradient(135deg, #4A1D27 0%, #6E2D3B 50%, #223D26 100%);
-        color: white;
-        padding: 70px 0;
-        border-radius: 32px;
-        margin: 40px auto;
-        max-width: calc(100% - 48px);
-        box-shadow: 0 20px 50px rgba(122, 51, 66, 0.25);
-        border: 1px solid rgba(255, 183, 197, 0.3);
-      }
-
-      .counters-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr));
-        gap: 40px;
-        text-align: center;
-      }
-
-      .counter-item {
-        position: relative;
-      }
-
-      .counter-number {
-        font-size: 3.25rem;
-        font-weight: 800;
-        background: linear-gradient(135deg, #FFB7C5 0%, #F2C7C7 50%, #D5F3D8 100%);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        margin-bottom: 8px;
-        display: block;
-      }
-
-      .counter-label {
-        font-size: 0.95rem;
-        font-weight: 500;
-        color: #F0DADC;
-        letter-spacing: 0.5px;
       }
 
       /* Review Cards Section */
@@ -767,7 +547,6 @@
       .review-card:hover {
         transform: translateY(-5px);
         border-color: #FFB7C5;
-        box-shadow: 0 15px 35px rgba(158, 75, 94, 0.12);
       }
 
       .review-author {
@@ -886,10 +665,8 @@
         border-top: 1px solid transparent;
       }
 
-      /* Active states for FAQ Accordion */
       .faq-item.active {
         border-color: #FFB7C5;
-        box-shadow: 0 10px 25px rgba(158, 75, 94, 0.1);
       }
 
       .faq-item.active .faq-toggle {
@@ -918,7 +695,6 @@
         overflow: hidden;
       }
 
-      /* Glowing bubble highlights inside CTA card */
       .cta-bubble {
         position: absolute;
         border-radius: 50%;
@@ -940,26 +716,9 @@
         font-size: 1.15rem;
         opacity: 0.95;
         margin-bottom: 36px;
-        max-width: 500px;
+        max-width: 520px;
         margin-left: auto;
         margin-right: auto;
-      }
-
-      .btn-white {
-        background: white;
-        color: #24A1DE;
-        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
-        font-weight: 700;
-        font-size: 1.05rem;
-        padding: 14px 40px;
-        border-radius: 14px;
-      }
-
-      .btn-white:hover {
-        transform: translateY(-3px);
-        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
-        background: #f8fafc;
-        color: #2095cf;
       }
 
       /* Footer Section */
@@ -1006,21 +765,9 @@
         text-decoration: underline;
       }
 
-      /* Responsive CSS overrides */
       @media (max-width: 968px) {
-        .hero-grid {
-          grid-template-columns: 1fr;
-          gap: 40px;
-          text-align: center;
-        }
-        .hero-left {
-          margin: 0 auto;
-        }
         .hero-title {
           font-size: 2.6rem;
-        }
-        .hero-actions {
-          justify-content: center;
         }
         .nav-header {
           padding: 14px 24px;
@@ -1034,36 +781,15 @@
         section {
           padding: 50px 0;
         }
-        .timer-bar {
-          position: relative !important;
-          top: auto !important;
-          margin-top: 0 !important;
-          font-size: 0.8rem;
-          padding: 4px 12px;
-        }
         .nav-header {
-          position: sticky !important;
-          top: 0 !important;
-          display: flex !important;
-          flex-direction: row !important;
-          justify-content: space-between !important;
-          align-items: center !important;
-          gap: 8px !important;
-          padding: 12px 16px !important;
-          z-index: 1000 !important;
-        }
-        .nav-header.scrolled {
-          padding: 10px 16px !important;
+          padding: 12px 16px;
         }
         .brand-logo {
-          font-size: 1.05rem !important;
-          font-weight: 800;
-          letter-spacing: -0.3px;
+          font-size: 1.05rem;
         }
         #telegramBtnHeader {
-          font-size: 0.8rem !important;
-          padding: 6px 12px !important;
-          border-radius: 8px;
+          font-size: 0.8rem;
+          padding: 6px 12px;
         }
         .hero-title {
           font-size: 1.85rem;
@@ -1074,7 +800,6 @@
         }
         .hero-desc {
           font-size: 0.95rem;
-          margin-bottom: 24px;
         }
         .hero-actions .btn {
           width: 100%;
@@ -1102,32 +827,24 @@
           text-align: center;
           gap: 16px;
         }
-        .counters-grid {
-          gap: 24px;
-        }
-        .counter-number {
-          font-size: 2.5rem;
-        }
 
-        /* Responsive Table */
         .table-wrapper {
           padding: 12px;
           border-radius: 16px;
-          background: linear-gradient(135deg, #FAF0F2, #F2FAF3);
         }
         .project-table {
           min-width: 100%;
         }
-        .project-table, 
-        .project-table thead, 
-        .project-table tbody, 
-        .project-table th, 
-        .project-table td, 
+        .project-table,
+        .project-table thead,
+        .project-table tbody,
+        .project-table th,
+        .project-table td,
         .project-table tr {
           display: block;
         }
         .project-table thead {
-          display: none; /* Hide headers */
+          display: none;
         }
         .project-table tbody tr {
           margin-bottom: 12px;
@@ -1135,7 +852,6 @@
           border-radius: 12px;
           background: linear-gradient(135deg, #ffffff, #FAF0F2);
           padding: 8px 12px;
-          box-shadow: 0 4px 12px rgba(158, 75, 94, 0.04);
         }
         .project-table tbody tr:last-child {
           margin-bottom: 0;
@@ -1171,34 +887,17 @@
     <noscript><img height="1" width="1" style="display:none"
     src="https://www.facebook.com/tr?id=1155708670169770&ev=PageView&noscript=1"
     /></noscript>
-    <!-- Background glow objects -->
+
     <div class="bg-glow bg-glow-1"></div>
     <div class="bg-glow bg-glow-2"></div>
     <div class="bg-glow bg-glow-3"></div>
-
-    <!-- MAIN WEBSITE CONTENT WRAPPER -->
-      <!-- Top Countdown Notification Bar -->
-      <div class="timer-bar" id="timerBar">
-        <div class="timer-content" id="timerContent">
-          <!-- SVG Timer Icon -->
-          <svg class="timer-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="10"></circle>
-            <polyline points="12 6 12 12 16 14"></polyline>
-          </svg>
-          <span>Link Redirect in <span class="countdown-val" id="countdownVal">25</span> seconds</span>
-          <button class="btn-stop-timer" id="btnStopTimer" onclick="stopCountdown()">Stop Timer</button>
-          <span class="timer-stopped-badge" id="timerStoppedBadge">Auto-Redirect Canceled</span>
-        </div>
-      </div>
 
     <!-- Header Navigation -->
     <header class="nav-header" id="navHeader">
       <a href="#" class="brand-logo" id="logoLink">
         VISHV BOOK PUBLICATION
       </a>
-      <!-- TELEGRAM CTA 1 OF 4 -->
       <a href="https://t.me/+4IJt8pwAscE0NTQ1" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-sm" id="telegramBtnHeader">
-        <!-- SVG Telegram Icon -->
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
           <path d="m22 2-7 20-4-9-9-4Z"></path>
           <path d="M22 2 11 13"></path>
@@ -1216,64 +915,58 @@
               <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
               <polyline points="22 4 12 14.01 9 11.01"></polyline>
             </svg>
-            100% Verified Remote Work
+            Remote Writing Assignments
           </div>
           <h1 class="hero-title">Work From Home <br><span>Book Writing Projects</span></h1>
-          <h2 class="hero-subtitle">Join India's Trusted Publication Company.</h2>
-          <p class="hero-desc">Earn up to ₹28,000 per Project by completing book writing assignments from home.</p>
-          
+          <h2 class="hero-subtitle">Project-Based Assignments with VISHV BOOK PUBLICATION</h2>
+          <p class="hero-desc">Review available writing scopes and project payouts of up to ₹28,000 per completed assignment, subject to guidelines and quality review.</p>
+          <p class="disclaimer-note">Note: Assignment availability, eligibility, and payouts depend on project guidelines, timely submission, and quality evaluation.</p>
+
           <div class="hero-actions">
-            <!-- TELEGRAM CTA PRIMARY -->
             <a href="https://t.me/+4IJt8pwAscE0NTQ1" target="_blank" rel="noopener noreferrer" class="btn btn-telegram" id="telegramBtnHeroPrimary">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                 <path d="m22 2-7 20-4-9-9-4Z"></path>
                 <path d="M22 2 11 13"></path>
               </svg>
-              Join Telegram
+              Join Telegram for Details
             </a>
           </div>
         </div>
       </div>
     </section>
 
-
-
     <!-- Trust Badges Section -->
     <section class="trust-badges-bar" id="trustBadges">
       <div class="container">
         <div class="badges-flex">
           <div class="trust-badge-item">
-            <!-- SVG Verified Check Icon -->
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
               <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
               <polyline points="22 4 12 14.01 9 11.01"></polyline>
             </svg>
-            Verified Company
+            Clear Guidelines
           </div>
           <div class="trust-badge-item">
-            <!-- SVG Secure Payments Lock Icon -->
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
               <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
               <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
             </svg>
-            Secure Payments
+            Standard Payout Process
           </div>
           <div class="trust-badge-item">
-            <!-- SVG WFH House Icon -->
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
               <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
             </svg>
             Work From Home
           </div>
           <div class="trust-badge-item">
-            <!-- SVG Professional Team Users Icon -->
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
               <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
               <circle cx="9" cy="7" r="4"></circle>
               <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
               <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
             </svg>
-            Professional Team
+            Coordinator Support
           </div>
         </div>
       </div>
@@ -1283,12 +976,11 @@
     <section id="about">
       <div class="container">
         <div class="section-heading-wrapper">
-          <span class="section-subtitle">Your Future Awaits</span>
-          <h2 class="section-title">Why Choose VISHV BOOK PUBLICATION?</h2>
+          <span class="section-subtitle">Overview</span>
+          <h2 class="section-title">How Remote Writing Works</h2>
         </div>
 
         <div class="about-grid">
-          <!-- Card 1 -->
           <div class="about-card" id="aboutCard1">
             <div class="about-icon-wrapper">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -1297,12 +989,11 @@
               </svg>
             </div>
             <div class="about-card-content">
-              <h3 class="about-card-title">Genuine Work From Home</h3>
-              <p class="about-card-desc">Experience 100% safe, reliable, and authentic book writing projects designed for remote fulfillment.</p>
+              <h3 class="about-card-title">Remote Assignment Flow</h3>
+              <p class="about-card-desc">Manuscript guidelines and project instructions are shared digitally so you can work from home.</p>
             </div>
           </div>
 
-          <!-- Card 2 -->
           <div class="about-card" id="aboutCard2">
             <div class="about-icon-wrapper">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -1311,12 +1002,11 @@
               </svg>
             </div>
             <div class="about-card-content">
-              <h3 class="about-card-title">Flexible Working Hours</h3>
-              <p class="about-card-desc">Work on your own terms. Decide when you want to write and balance your tasks perfectly with life.</p>
+              <h3 class="about-card-title">Flexible Schedule</h3>
+              <p class="about-card-desc">Plan your writing hours around your schedule while meeting the assigned project timeline.</p>
             </div>
           </div>
 
-          <!-- Card 3 -->
           <div class="about-card" id="aboutCard3">
             <div class="about-icon-wrapper">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -1326,12 +1016,11 @@
               </svg>
             </div>
             <div class="about-card-content">
-              <h3 class="about-card-title">No Office Visit Required</h3>
-              <p class="about-card-desc">Entire hiring, training, assignment delivery, and support happen digitally from start to finish.</p>
+              <h3 class="about-card-title">No Office Visit Needed</h3>
+              <p class="about-card-desc">Onboarding, project instructions, and submission sharing take place online.</p>
             </div>
           </div>
 
-          <!-- Card 4 -->
           <div class="about-card" id="aboutCard4">
             <div class="about-icon-wrapper">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -1341,12 +1030,11 @@
               </svg>
             </div>
             <div class="about-card-content">
-              <h3 class="about-card-title">Timely Payment</h3>
-              <p class="about-card-desc">Receive guaranteed, prompt payment instantly to your banking account upon project approval.</p>
+              <h3 class="about-card-title">Evaluation-Based Payout</h3>
+              <p class="about-card-desc">Payouts are processed after submission review confirms adherence to project requirements.</p>
             </div>
           </div>
 
-          <!-- Card 5 -->
           <div class="about-card" id="aboutCard5">
             <div class="about-icon-wrapper">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -1354,12 +1042,11 @@
               </svg>
             </div>
             <div class="about-card-content">
-              <h3 class="about-card-title">Beginner Friendly</h3>
-              <p class="about-card-desc">No prior publishing or professional writing experience required. Complete layouts and instructions are provided.</p>
+              <h3 class="about-card-title">Structured Format</h3>
+              <p class="about-card-desc">Layouts and formatting rules are provided so beginners can follow each step clearly.</p>
             </div>
           </div>
 
-          <!-- Card 6 -->
           <div class="about-card" id="aboutCard6">
             <div class="about-icon-wrapper">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -1369,8 +1056,8 @@
               </svg>
             </div>
             <div class="about-card-content">
-              <h3 class="about-card-title">Work from Anywhere</h3>
-              <p class="about-card-desc">Work from any location in India, using your laptop, tablet or smartphone without any hassle.</p>
+              <h3 class="about-card-title">Accessible Across India</h3>
+              <p class="about-card-desc">Participate from different cities using compatible devices as specified in the project brief.</p>
             </div>
           </div>
         </div>
@@ -1381,8 +1068,8 @@
     <section id="projects">
       <div class="container">
         <div class="section-heading-wrapper">
-          <span class="section-subtitle">Flexible Assignments</span>
-          <h2 class="section-title">Available Book Projects & Rewards</h2>
+          <span class="section-subtitle">Sample Project Scope</span>
+          <h2 class="section-title">Book Writing Project Tiers</h2>
         </div>
 
         <div class="table-wrapper">
@@ -1391,34 +1078,34 @@
               <tr>
                 <th>Project</th>
                 <th>Pages</th>
-                <th>Duration</th>
-                <th>Reward</th>
+                <th>Timeline</th>
+                <th>Project Fee</th>
               </tr>
             </thead>
             <tbody>
               <tr id="projectRow1">
                 <td data-label="Project" class="td-bold">Project 1</td>
                 <td data-label="Pages">50 Pages (Front+Back=100)</td>
-                <td data-label="Duration">7 Days</td>
-                <td data-label="Reward"><span class="reward-tag">₹13,500</span></td>
+                <td data-label="Timeline">7 Days</td>
+                <td data-label="Project Fee"><span class="reward-tag">₹13,500</span></td>
               </tr>
               <tr id="projectRow2">
                 <td data-label="Project" class="td-bold">Project 2</td>
                 <td data-label="Pages">90 Pages (Front+Back=180)</td>
-                <td data-label="Duration">10 Days</td>
-                <td data-label="Reward"><span class="reward-tag">₹19,000</span></td>
+                <td data-label="Timeline">10 Days</td>
+                <td data-label="Project Fee"><span class="reward-tag">₹19,000</span></td>
               </tr>
               <tr id="projectRow3">
                 <td data-label="Project" class="td-bold">Project 3</td>
                 <td data-label="Pages">120 Pages (Front+Back=240)</td>
-                <td data-label="Duration">15 Days</td>
-                <td data-label="Reward"><span class="reward-tag">₹22,000</span></td>
+                <td data-label="Timeline">15 Days</td>
+                <td data-label="Project Fee"><span class="reward-tag">₹22,000</span></td>
               </tr>
               <tr id="projectRow4">
                 <td data-label="Project" class="td-bold">Project 4</td>
                 <td data-label="Pages">190 Pages (Front+Back=380)</td>
-                <td data-label="Duration">26 Days</td>
-                <td data-label="Reward"><span class="reward-tag">₹28,000</span></td>
+                <td data-label="Timeline">26 Days</td>
+                <td data-label="Project Fee"><span class="reward-tag">₹28,000</span></td>
               </tr>
             </tbody>
           </table>
@@ -1431,29 +1118,25 @@
       <div class="container">
         <div class="section-heading-wrapper">
           <span class="section-subtitle">How It Works</span>
-          <h2 class="section-title">Simple 4-Step Process</h2>
+          <h2 class="section-title">4-Step Assignment Flow</h2>
         </div>
 
         <div class="process-grid">
-          <!-- Step 1 -->
           <div class="process-step" id="processStep1">
             <div class="process-icon-outer">
               <span class="process-step-num">1</span>
-              <!-- SVG Telegram Arrow Icon -->
               <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="m22 2-7 20-4-9-9-4Z"></path>
                 <path d="M22 2 11 13"></path>
               </svg>
             </div>
             <h3 class="process-title">Join Telegram</h3>
-            <p class="process-desc">Join our official channel to view all active openings and connect with supervisors.</p>
+            <p class="process-desc">Join the channel to read current assignment terms and speak with a coordinator.</p>
           </div>
 
-          <!-- Step 2 -->
           <div class="process-step" id="processStep2">
             <div class="process-icon-outer">
               <span class="process-step-num">2</span>
-              <!-- SVG File Icon -->
               <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                 <polyline points="14 2 14 8 20 8"></polyline>
@@ -1461,76 +1144,47 @@
                 <line x1="16" y1="17" x2="8" y2="17"></line>
               </svg>
             </div>
-            <h3 class="process-title">Receive Project</h3>
-            <p class="process-desc">Get assigned custom manuscript guidelines, templates, and reference materials.</p>
+            <h3 class="process-title">Receive Brief</h3>
+            <p class="process-desc">Review layout instructions, page count requirements, and delivery rules.</p>
           </div>
 
-          <!-- Step 3 -->
           <div class="process-step" id="processStep3">
             <div class="process-icon-outer">
               <span class="process-step-num">3</span>
-              <!-- SVG Edit Pen Icon -->
               <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 20h9"></path>
                 <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
               </svg>
             </div>
-            <h3 class="process-title">Complete Writing</h3>
-            <p class="process-desc">Write down the project details as requested and submit within the designated timeframe.</p>
+            <h3 class="process-title">Complete & Submit</h3>
+            <p class="process-desc">Complete the writing task per instructions and submit within the given timeline.</p>
           </div>
 
-          <!-- Step 4 -->
           <div class="process-step" id="processStep4">
             <div class="process-icon-outer">
               <span class="process-step-num">4</span>
-              <!-- SVG Cash Reward Icon -->
               <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <rect x="2" y="4" width="20" height="16" rx="2" ry="2"></rect>
                 <line x1="12" y1="18" x2="12" y2="18.01"></line>
                 <line x1="12" y1="6" x2="12" y2="14"></line>
               </svg>
             </div>
-            <h3 class="process-title">Get Paid</h3>
-            <p class="process-desc">Receive payment instantly on successful evaluation of your submission.</p>
+            <h3 class="process-title">Review & Payout</h3>
+            <p class="process-desc">Approved submissions receive payout through standard bank/UPI transfer methods.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Why Trust Us Section -->
-    <section class="counters-section" id="counters">
-      <div class="container">
-        <div class="counters-grid">
-          <div class="counter-item">
-            <span class="counter-number" data-target="2500" data-suffix="+">0</span>
-            <span class="counter-label">Happy Clients</span>
-          </div>
-          <div class="counter-item">
-            <span class="counter-number" data-target="5200" data-suffix="+">0</span>
-            <span class="counter-label">Projects Completed</span>
-          </div>
-          <div class="counter-item">
-            <span class="counter-number" data-target="98" data-suffix="%">0</span>
-            <span class="counter-label">Success Rate</span>
-          </div>
-          <div class="counter-item">
-            <span class="counter-number" data-target="24" data-suffix="×7">0</span>
-            <span class="counter-label">Support</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Client Reviews Section -->
+    <!-- Participant Feedback Section -->
     <section id="reviews">
       <div class="container">
         <div class="section-heading-wrapper">
-          <span class="section-subtitle">Testimonials</span>
-          <h2 class="section-title">What Our Writers Say</h2>
+          <span class="section-subtitle">Participant Feedback</span>
+          <h2 class="section-title">Notes From Contributors</h2>
         </div>
 
         <div class="reviews-grid">
-          <!-- Review 1 - Male -->
           <div class="review-card" id="reviewCard1">
             <div class="review-author">
               <div class="author-avatar-outer">
@@ -1541,37 +1195,30 @@
               </div>
               <div class="author-info">
                 <span class="author-name">Arun Kumar</span>
-                <span class="author-tag">Part-time Writer</span>
+                <span class="author-tag">Part-time Contributor</span>
               </div>
             </div>
-            <div class="star-rating">
-              ★★★★★
-            </div>
-            <p class="review-text">"Very genuine work and payment received on time."</p>
+            <div class="star-rating">★★★★★</div>
+            <p class="review-text">"Clear instructions and smooth submission process on my assigned project."</p>
           </div>
 
-          <!-- Review 2 - Female -->
           <div class="review-card" id="reviewCard2">
             <div class="review-author">
               <div class="author-avatar-outer">
                 <svg viewBox="0 0 100 100" width="56" height="56">
                   <circle cx="50" cy="50" r="48" fill="#D5F3D8"></circle>
                   <path d="M50 22c-7.2 0-13 5.8-13 13 0 4.2 2 7.9 5.1 10.3C32.3 48.9 26 57.7 26 68h48c0-10.3-6.3-19.1-16.1-22.7 3.1-2.4 5.1-6.1 5.1-10.3 0-7.2-5.8-13-13-13z" fill="#9E4B5E"></path>
-                  <path d="M37 35c0-10 4-13 13-13s13 3 13 13-4 13-13 13-13-3-13-13z" fill="#FFB7C5" opacity="0.6"></path>
                 </svg>
               </div>
               <div class="author-info">
                 <span class="author-name">Sneha Sharma</span>
-                <span class="author-tag">Housewife / Writer</span>
+                <span class="author-tag">Home-based Contributor</span>
               </div>
             </div>
-            <div class="star-rating">
-              ★★★★★
-            </div>
-            <p class="review-text">"Best publication company for writing jobs."</p>
+            <div class="star-rating">★★★★★</div>
+            <p class="review-text">"Helpful to manage writing tasks from home alongside daily routines."</p>
           </div>
 
-          <!-- Review 3 - Male -->
           <div class="review-card" id="reviewCard3">
             <div class="review-author">
               <div class="author-avatar-outer">
@@ -1582,73 +1229,11 @@
               </div>
               <div class="author-info">
                 <span class="author-name">Rohan Gupta</span>
-                <span class="author-tag">College Student</span>
+                <span class="author-tag">Student Contributor</span>
               </div>
             </div>
-            <div class="star-rating">
-              ★★★★★
-            </div>
-            <p class="review-text">"Easy process and friendly support."</p>
-          </div>
-
-          <!-- Review 4 - Female -->
-          <div class="review-card" id="reviewCard4">
-            <div class="review-author">
-              <div class="author-avatar-outer">
-                <svg viewBox="0 0 100 100" width="56" height="56">
-                  <circle cx="50" cy="50" r="48" fill="#F2C7C7"></circle>
-                  <path d="M50 22c-7.2 0-13 5.8-13 13 0 4.2 2 7.9 5.1 10.3C32.3 48.9 26 57.7 26 68h48c0-10.3-6.3-19.1-16.1-22.7 3.1-2.4 5.1-6.1 5.1-10.3 0-7.2-5.8-13-13-13z" fill="#9E4B5E"></path>
-                </svg>
-              </div>
-              <div class="author-info">
-                <span class="author-name">Meera Nair</span>
-                <span class="author-tag">Freelance Copywriter</span>
-              </div>
-            </div>
-            <div class="star-rating">
-              ★★★★★
-            </div>
-            <p class="review-text">"Completed my first project successfully."</p>
-          </div>
-
-          <!-- Review 5 - Male -->
-          <div class="review-card" id="reviewCard5">
-            <div class="review-author">
-              <div class="author-avatar-outer">
-                <svg viewBox="0 0 100 100" width="56" height="56">
-                  <circle cx="50" cy="50" r="48" fill="#D5F3D8"></circle>
-                  <path d="M50 25c-8.3 0-15 6.7-15 15 0 5.4 2.8 10.1 7.1 12.8C31.5 56.4 24 66.3 24 78h52c0-11.7-7.5-21.6-18.1-25.2 4.3-2.7 7.1-7.4 7.1-12.8 0-8.3-6.7-15-15-15z" fill="#9E4B5E"></path>
-                </svg>
-              </div>
-              <div class="author-info">
-                <span class="author-name">Sanjay Patel</span>
-                <span class="author-tag">Educator</span>
-              </div>
-            </div>
-            <div class="star-rating">
-              ★★★★★
-            </div>
-            <p class="review-text">"Highly recommended."</p>
-          </div>
-
-          <!-- Review 6 - Female -->
-          <div class="review-card" id="reviewCard6">
-            <div class="review-author">
-              <div class="author-avatar-outer">
-                <svg viewBox="0 0 100 100" width="56" height="56">
-                  <circle cx="50" cy="50" r="48" fill="#FFB7C5"></circle>
-                  <path d="M50 22c-7.2 0-13 5.8-13 13 0 4.2 2 7.9 5.1 10.3C32.3 48.9 26 57.7 26 68h48c0-10.3-6.3-19.1-16.1-22.7 3.1-2.4 5.1-6.1 5.1-10.3 0-7.2-5.8-13-13-13z" fill="#4A7A52"></path>
-                </svg>
-              </div>
-              <div class="author-info">
-                <span class="author-name">Pooja Deshmukh</span>
-                <span class="author-tag">Content Creator</span>
-              </div>
-            </div>
-            <div class="star-rating">
-              ★★★★★
-            </div>
-            <p class="review-text">"Professional team."</p>
+            <div class="star-rating">★★★★★</div>
+            <p class="review-text">"Easy to follow guidelines and responsive support when I had questions."</p>
           </div>
         </div>
       </div>
@@ -1663,12 +1248,10 @@
         </div>
 
         <div class="faq-wrapper">
-          <!-- Item 1 -->
           <div class="faq-item">
             <div class="faq-header" onclick="toggleFaq(this)">
-              <span class="faq-question">Is this genuine?</span>
+              <span class="faq-question">How do I check current assignment availability?</span>
               <span class="faq-toggle">
-                <!-- SVG Chevron Down Icon -->
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                   <polyline points="6 9 12 15 18 9"></polyline>
                 </svg>
@@ -1676,15 +1259,14 @@
             </div>
             <div class="faq-content">
               <div class="faq-answer">
-                Yes, absolutely. VISHV BOOK PUBLICATION is a trusted, registered entity with verified payouts and structural support. Our remote writing projects empower hundreds of freelancers across the country.
+                Join the Telegram channel to view current project scopes, timelines, and instructions shared by the team.
               </div>
             </div>
           </div>
 
-          <!-- Item 2 -->
           <div class="faq-item">
             <div class="faq-header" onclick="toggleFaq(this)">
-              <span class="faq-question">How will I receive work?</span>
+              <span class="faq-question">How does project evaluation and payout work?</span>
               <span class="faq-toggle">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                   <polyline points="6 9 12 15 18 9"></polyline>
@@ -1693,15 +1275,14 @@
             </div>
             <div class="faq-content">
               <div class="faq-answer">
-                Once registered via Telegram, our supervisors assign manuscripts, layout specifications, and instruction files directly over secure digital channels (Telegram or Email) for seamless access.
+                Completed work is reviewed against the assignment guidelines and timeline before payout processing via bank transfer or UPI.
               </div>
             </div>
           </div>
 
-          <!-- Item 3 -->
           <div class="faq-item">
             <div class="faq-header" onclick="toggleFaq(this)">
-              <span class="faq-question">How will payment be made?</span>
+              <span class="faq-question">Can students or part-time writers apply?</span>
               <span class="faq-toggle">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                   <polyline points="6 9 12 15 18 9"></polyline>
@@ -1710,15 +1291,14 @@
             </div>
             <div class="faq-content">
               <div class="faq-answer">
-                Payments are made immediately upon submission review. We support all major methods, including Direct Bank Transfer (NEFT/IMPS), UPI/GPAY/PhonePe, and online wallets securely.
+                Yes, applicants from different backgrounds can review the project requirements and apply if they can meet the timeline and guidelines.
               </div>
             </div>
           </div>
 
-          <!-- Item 4 -->
           <div class="faq-item">
             <div class="faq-header" onclick="toggleFaq(this)">
-              <span class="faq-question">Can students apply?</span>
+              <span class="faq-question">Is a laptop mandatory?</span>
               <span class="faq-toggle">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                   <polyline points="6 9 12 15 18 9"></polyline>
@@ -1727,58 +1307,7 @@
             </div>
             <div class="faq-content">
               <div class="faq-answer">
-                Yes, students are highly welcome to apply! This is a perfect opportunity to earn extra income in your free time without disturbing your academic schedules.
-              </div>
-            </div>
-          </div>
-
-          <!-- Item 5 -->
-          <div class="faq-item">
-            <div class="faq-header" onclick="toggleFaq(this)">
-              <span class="faq-question">Can housewives apply?</span>
-              <span class="faq-toggle">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="6 9 12 15 18 9"></polyline>
-                </svg>
-              </span>
-            </div>
-            <div class="faq-content">
-              <div class="faq-answer">
-                Definitely. Many of our most successful and active writers are housewives who balance domestic work with writing assignments easily.
-              </div>
-            </div>
-          </div>
-
-          <!-- Item 6 -->
-          <div class="faq-item">
-            <div class="faq-header" onclick="toggleFaq(this)">
-              <span class="faq-question">Is laptop mandatory?</span>
-              <span class="faq-toggle">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="6 9 12 15 18 9"></polyline>
-                </svg>
-              </span>
-            </div>
-            <div class="faq-content">
-              <div class="faq-answer">
-                No, a laptop is not mandatory. You can comfortably write assignments on a smartphone, tablet, or notepad depending on the project instructions.
-              </div>
-            </div>
-          </div>
-
-          <!-- Item 7 -->
-          <div class="faq-item">
-            <div class="faq-header" onclick="toggleFaq(this)">
-              <span class="faq-question">Can I work part-time?</span>
-              <span class="faq-toggle">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="6 9 12 15 18 9"></polyline>
-                </svg>
-              </span>
-            </div>
-            <div class="faq-content">
-              <div class="faq-answer">
-                Yes. Since there are no fixed shifts or office hours, you can schedule and perform work whenever you are free, making it highly flexible.
+                Device and format requirements vary by project brief; check the specific assignment guidelines before starting.
               </div>
             </div>
           </div>
@@ -1791,10 +1320,9 @@
       <div class="cta-card">
         <div class="cta-bubble cta-bubble-1"></div>
         <div class="cta-bubble cta-bubble-2"></div>
-        
-        <h2 class="cta-title">Ready to Start Your First Project?</h2>
-        <p class="cta-desc">Join our Telegram channel now and receive complete details.</p>
-        <!-- TELEGRAM CTA 4 OF 4 -->
+
+        <h2 class="cta-title">Want Full Project Guidelines?</h2>
+        <p class="cta-desc">Open the Telegram channel to review project details, timelines, and instructions.</p>
         <a href="https://t.me/+4IJt8pwAscE0NTQ1" target="_blank" rel="noopener noreferrer" class="btn btn-telegram" id="telegramBtnFooterCta" style="padding: 14px 36px; font-size: 1.05rem;">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="m22 2-7 20-4-9-9-4Z"></path>
@@ -1813,12 +1341,11 @@
             © 2026 VISHV BOOK PUBLICATION
           </div>
           <div class="footer-center">
-            <!-- SVG Verified Seal -->
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="10"></circle>
               <polyline points="12 8 12 12 14 14"></polyline>
             </svg>
-            <span>Trusted Publication Company</span>
+            <span>Remote Writing Assignments</span>
           </div>
           <div class="footer-right">
             Design By <a href="https://bharatx-website-agency.vercel.app/" target="_blank" rel="noopener noreferrer">BharatX Web Agency</a>
@@ -1827,28 +1354,13 @@
       </div>
     </footer>
 
-    <!-- JavaScript code -->
-    <!-- Standalone website scripts (no external admin/cloud panel) -->
     <script>
-      // --- Meta Pixel Tracking for Telegram ---
       function trackTelegramAction(actionType, url) {
         const destUrl = url || 'https://t.me/+4IJt8pwAscE0NTQ1';
-        const cacheBuster = Math.random();
-
-        // 1. Direct Image Tracking (Extremely reliable fallback, fires instantly, bypassing JS SDK blockers)
-        const imgContact = new Image();
-        imgContact.src = "https://www.facebook.com/tr?id=1155708670169770&ev=Contact&noscript=1&cd[content_name]=Telegram+Join+Button&cd[action_type]=" + encodeURIComponent(actionType) + "&cd[destination]=" + encodeURIComponent(destUrl) + "&r=" + cacheBuster;
-
-        const imgLead = new Image();
-        imgLead.src = "https://www.facebook.com/tr?id=1155708670169770&ev=Lead&noscript=1&cd[content_name]=Telegram+Join+Button&cd[action_type]=" + encodeURIComponent(actionType) + "&cd[destination]=" + encodeURIComponent(destUrl) + "&r=" + cacheBuster;
-
-        // 2. Standard Facebook Pixel SDK Track
         if (typeof fbq === 'function') {
           fbq('track', 'Contact', {
             content_name: 'Telegram Join Button',
-            content_category: 'Telegram Redirect',
-            value: 1.0,
-            currency: 'INR',
+            content_category: 'Telegram Link',
             action_type: actionType
           });
           fbq('track', 'Lead', {
@@ -1862,7 +1374,6 @@
         }
       }
 
-      // Track all direct clicks on anchor links pointing to t.me
       document.addEventListener('click', function(e) {
         const anchor = e.target.closest('a');
         if (anchor && anchor.href && anchor.href.includes('t.me')) {
@@ -1870,15 +1381,6 @@
         }
       });
 
-      // Helper function to handle safe redirection with pixel dispatch delay
-      function triggerRedirect(url) {
-        trackTelegramAction('redirect', url);
-        setTimeout(() => {
-          window.location.href = url;
-        }, 300);
-      }
-
-      // --- Sticky Header Styling ---
       window.addEventListener('scroll', () => {
         const header = document.getElementById('navHeader');
         if (header) {
@@ -1890,60 +1392,11 @@
         }
       });
 
-      // --- Countdown Timer Logic ---
-      let timeLeft = 25;
-      const countdownElement = document.getElementById('countdownVal');
-      let redirectTimeout = null;
-
-      const countdownInterval = setInterval(() => {
-        timeLeft--;
-        if (timeLeft >= 0) {
-          if (countdownElement) {
-            countdownElement.textContent = timeLeft;
-          }
-        }
-
-        if (timeLeft <= 0) {
-          clearInterval(countdownInterval);
-          // Redirect user to Telegram
-          triggerRedirect("https://t.me/+4IJt8pwAscE0NTQ1");
-        }
-      }, 1000);
-
-      function stopCountdown() {
-        clearInterval(countdownInterval);
-        
-        const timerContent = document.getElementById('timerContent');
-        if (timerContent) {
-          timerContent.innerHTML = `
-            <svg class="timer-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="10"></circle>
-              <polyline points="12 6 12 12 16 14"></polyline>
-            </svg>
-            <span class="blink" style="font-weight: 800; background: rgba(239, 68, 68, 0.35); padding: 2px 8px; border-radius: 4px; color: #fecaca; font-size: 0.75rem; letter-spacing: 0.5px;">STOP</span>
-            <span style="font-weight: 500;">Redirecting in 1 minute</span>
-          `;
-        }
-        
-        if (redirectTimeout) {
-          clearTimeout(redirectTimeout);
-        }
-        redirectTimeout = setTimeout(() => {
-          triggerRedirect("https://t.me/+4IJt8pwAscE0NTQ1");
-        }, 60000);
-      }
-
-      window.stopCountdown = stopCountdown;
-
-
-
-      // --- FAQ Accordion Toggle ---
       function toggleFaq(header) {
         const currentItem = header.parentElement;
         const allItems = document.querySelectorAll('.faq-item');
         const content = currentItem.querySelector('.faq-content');
 
-        // Close other items
         allItems.forEach((item) => {
           if (item !== currentItem && item.classList.contains('active')) {
             item.classList.remove('active');
@@ -1951,7 +1404,6 @@
           }
         });
 
-        // Toggle current item
         if (currentItem.classList.contains('active')) {
           currentItem.classList.remove('active');
           content.style.maxHeight = null;
@@ -1959,53 +1411,6 @@
           currentItem.classList.add('active');
           content.style.maxHeight = content.scrollHeight + "px";
         }
-      }
-
-      // --- Animated Counting Logic using IntersectionObserver ---
-      const statsSection = document.getElementById('counters');
-      const counters = document.querySelectorAll('.counter-number');
-      let triggered = false;
-
-      const runCounters = () => {
-        const speed = 150; // controls counting speed
-
-        counters.forEach(counter => {
-          const updateCount = () => {
-            const target = parseInt(counter.getAttribute('data-target'), 10);
-            const suffix = counter.getAttribute('data-suffix') || '';
-            const countStr = counter.innerText;
-            
-            // Clean value from suffix to extract raw count
-            let currentVal = parseInt(countStr.replace(/[+%×]/g, ''), 10) || 0;
-            const step = Math.ceil(target / speed);
-
-            if (currentVal < target) {
-              currentVal += step;
-              if (currentVal >= target) {
-                counter.innerText = target + suffix;
-              } else {
-                counter.innerText = currentVal + suffix;
-                setTimeout(updateCount, 15);
-              }
-            } else {
-              counter.innerText = target + suffix;
-            }
-          };
-          updateCount();
-        });
-      };
-
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting && !triggered) {
-            triggered = true;
-            runCounters();
-          }
-        });
-      }, { threshold: 0.2 });
-
-      if (statsSection) {
-        observer.observe(statsSection);
       }
     </script>
   </body>
